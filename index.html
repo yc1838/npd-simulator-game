@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NPD Simulator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'deco-gold': '#d4af37',
+              'deco-gold-dim': '#aa8c2c',
+              'deco-black': '#0a0a0a',
+              'deco-charcoal': '#1a1a1a',
+              'deco-cream': '#f5f5dc',
+              'deco-red': '#8a0000',
+            },
+            backgroundImage: {
+              'deco-pattern': "radial-gradient(circle at 50% 50%, #1a1a1a 0%, #000000 100%)",
+              'gold-gradient': "linear-gradient(45deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c)",
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Montserrat', sans-serif;
+        background-color: #050505;
+        color: #f5f5dc;
+      }
+      .font-serif {
+        font-family: 'Playfair Display', serif;
+      }
+      .font-deco {
+        font-family: 'Cinzel', serif;
+      }
+      
+      /* Custom scrollbar */
+      .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+      }
+      .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+
+      /* Text Gradients */
+      .text-gold {
+        background: linear-gradient(to bottom, #cfc09f 22%, #634f2c 24%, #cfc09f 26%, #cfc09f 27%, #ffecb3 40%, #3a2c0f 78%); 
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        color: #d4af37;
+      }
+      
+      .border-gold {
+        border-image: linear-gradient(to right, #bf953f, #fcf6ba, #bf953f) 1;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
